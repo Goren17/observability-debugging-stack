@@ -1,0 +1,11 @@
+apiVersion: 1
+
+providers:
+  - name: Observability Debugging Lab
+    orgId: 1
+    folder: Portfolio
+    type: file
+    disableDeletion: true
+    editable: true
+    options:
+      path: /var/lib/grafana/dashboards
